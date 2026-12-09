@@ -1,0 +1,15 @@
+
+# Compiled programs
+bin/
+*.exe
+*.o
+
+# Temporary files
+*.tmp
+
+# Python cache
+__pycache__/
+
+# VS Code logs
+.vscode/*.log
+
