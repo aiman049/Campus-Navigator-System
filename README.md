@@ -1,11 +1,9 @@
 # Campus Navigator
 # Comparing Priority Queue Implementations for Shortest-Path Finding in a University Road Network
-
 Campus Navigator is a Data Structures semester project that models a university campus as a weighted, undirected graph. It helps users search for campus locations and calculate the shortest walking route between two locations.
 The main purpose of this project is not just to find a route. It is to study how different priority queue implementations affect the performance of Dijkstra's shortest path algorithm when the same problem is solved using different data structures.
 
 ## Project Overview
-
 A university campus contains many locations, including departments, classrooms, laboratories, offices, libraries, cafeterias, and hostels. Finding a suitable route between two locations can be represented as a graph problem.
 In Campus Navigator:
 
