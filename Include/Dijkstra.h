@@ -96,7 +96,3 @@ inline DijkstraResult* dijkstraBinaryHeap(const Graph& graph,int source)
 {
     return runDijkstra<BinaryMinHeapPQ>(graph, source);
 }
-inline DijkstraResult* dijkstraStdReference(const Graph& graph,int source)
-{
-    return runDijkstra<StdReferencePQ>(graph, source);
-}
