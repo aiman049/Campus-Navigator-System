@@ -81,6 +81,18 @@ For a graph with V vertices and E edges, the corresponding worst-case Dijkstra b
 | Sorted Linked List | O(V² + E) |
 | Binary Min Heap | O((V + E) log V) |
 These are theoretical bounds. Actual performance is evaluated experimentally using the generated datasets.
+## Compilation and Execution
+
+Requirements
+1. C++ compiler supporting C++17
+2. GCC / MinGW or MSYS2
+3. Visual Studio Code (recommended)
+Compile & Run the following command from the project root directory:
+g++ -std=c++17 -O2 -Wall -Wextra -pedantic Source/Graph.cpp Source/Dataset.cpp Source/main.cpp -o bin/CampusNavigator.exe
+Execute On Windows PowerShell.
+.\bin\CampusNavigator.exe
+
+Make sure the required project folders exist before running the application.
 ## System Features
 The interactive command line interface provides:
 1. Display all campus locations with pagination.
